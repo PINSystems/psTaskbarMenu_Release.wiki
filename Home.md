@@ -1,4 +1,4 @@
-# Welcome to the psTaskbarMenu wiki!
+<h1>Welcome to the psTaskbarMenu wiki!</h1>
 <br/>
 * <a href="https://www.pinsystems.com/apps/psTaskbarMenu.aspx">Application Site/Documentation</a> <br/>
 * Current Version: 1.0.1.0 <br/>
@@ -8,6 +8,6 @@
 <br/>
 <hr/>
 <br/>
-## News
+<h2>News</h2>
 psTaskbarMenu 1.0.0.1 is ready for use.  
 We 
