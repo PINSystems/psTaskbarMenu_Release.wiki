@@ -8,10 +8,35 @@
 <hr/>
 <h1>News</h1>
 Version 1.0.1.0 has been released. This version includes a substantial upgrade to how application integrity 
-is validated. Version detail/validation and downloads have moved (link below). psTaskbarMenu now 
-validates the download package hash before executing an update. It also includes file validation logic.  
-Application files are hashed and those hashes are compared against release file hashes. 
-Along with adding these security features, we wanted to change how aplication information is 
-retrieved and updates processed. If for some reason our file hosting changes it can be updated via 
-the psTaskbarMenu file. Note: This .xmlini file is included in the application validation logic, 
-so if it validates, the original URLs are still configured.
+is validated. Detail data and downloads have moved (link below). psTaskbarMenu now validates the download 
+package hash before executing an update. It also includes file validation logic. Application files are hashed 
+and those hashes are compared against release file hashes. Along with adding these security features, we 
+wanted to change how aplication information is retrieved and updates processed. If for some reason our file 
+hosting changes it can be updated via the psTaskbarMenu file. Note: This .xmlini file is included in the 
+application folder and subsequently validation logic, so if validation is successful, the original URLs are 
+still configured. Validation takes place during upgrade and when the new Validate link is clicked on the 
+About user interface.
+<br/>
+<h2>What does all of this mean?</h2> <br/>
+psTaskbarMenu verion 1.0.0.14 and below will not update automatically to 1.0.1.0.  
+We apologize for the inconvenience, but these updates increase security substantially and worth the pain.
+<br/>
+<h2>How do I upgrade from version 1.0.0.<i>n</i>?</h2> <br/>
+The easiest way: <br/>
+1. Download the current version <br/>
+    &nbsp;&nbsp;&nbsp;Save the zip file to somewhere accessible, like your desktop. <br/>
+2. Upzip the download into an empty folder.  Again, probably on your desktop. <br/>
+3. Open psTaskbarMenu and go to the Settings UI <br/>
+4. Select "App Folder" <br/>
+    &nbsp;&nbsp;&nbsp;This opens an Explorer window pointing to the folder containing the application.  <br/> 
+5. Close psTaskbarMenu (x in upper right corner) <br/>
+6. Switch to the application folder window <br/>
+7. Delete allof the files <br/>
+8. Copy all of the files from the folder created in step 2 to the application folder <br/>
+9. Verify that psTaskbarMenu runs <br/>
+10. Delete the folder created in step 2 <br/>
+<br/>
+<h1>Coming Soon...</h1>
+* In the near future (v1.0.1.1?) psTaskbarMenu will be signed.  We'll see what the certificate requirements are. 
+
+
