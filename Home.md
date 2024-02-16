@@ -37,6 +37,8 @@ The easiest way: <br/>
 8. Go to About in psTaskbarMenu and click Validate. <br/>
 <br/>
 <h1>Coming Soon...</h1>
-* In the near future, hopefully v1.0.1.1, we'll get started researcing code signing.
+* In the near future, hopefully v1.0.1.1, we'll get started researcing code signing. <br/>
+<br/>
+<br/>
 
 
