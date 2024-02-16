@@ -21,7 +21,7 @@ About user interface.
 psTaskbarMenu verion 1.0.0.14 and below will not update automatically to 1.0.1.0.  
 We apologize for the inconvenience, but these updates increase security substantially and worth the pain.
 <br/>
-<h2>How do I upgrade from version 1.0.0.<i>n</i>?</h2>
+<h2>How do I upgrade from version <font color="#678494">1.0.0.X</font> to <font color="#678494">1.0.1.0+</font></h2>
 The easiest way: <br/>
 1. Download the current version <br/>
     &nbsp;&nbsp;&nbsp;Save the zip file to somewhere accessible, like your desktop. <br/>
