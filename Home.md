@@ -42,6 +42,6 @@ If validation succedes, continue with step 11 <br/>
 12. Delete the downloaded zip file <br/> 
 <br/>
 <h1>Coming Soon...</h1>
-* In the near future (v1.0.1.1?) psTaskbarMenu we'll get started researcing code signing.
+* In the near future, hopefully v1.0.1.1, we'll get started researcing code signing.
 
 
