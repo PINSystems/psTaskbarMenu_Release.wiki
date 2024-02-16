@@ -25,17 +25,17 @@ We apologize for the inconvenience, but these updates increase security substant
 The easiest way: <br/>
 &nbsp;<i>Note: The following describes how to manually update an existing installation </i> <br/>
 1. Download the current version <br/>
-    &nbsp;&nbsp;&nbsp;&nbsp;Save the zip file to somewhere accessible, like your desktop. <br/>
+   Save the zip file to somewhere accessible, like your desktop. <br/>
 2. Upzip the downloaded zip file into an empty folder.  Again, probably on your desktop. <br/>
 3. Open psTaskbarMenu and go to the Settings UI <br/>
 4. Select "App Folder" (lower left) <br/>
-    &nbsp;&nbsp;&nbsp;&nbsp;This opens an Explorer window pointing to the folder containing the runninginstance of psTaskbarMenu <br/> 
+   This opens an Explorer window pointing to the folder containing the runninginstance of psTaskbarMenu <br/> 
 5. Close psTaskbarMenu (X in upper right corner) <br/>
 6. Switch to the application folder window (opened in step 4) <br/>
 7. Delete all of the files from the application folder <br/>
 8. Copy all of the files from the folder created in step 2 (the new version) to the application folder <br/>
 9. Verify that psTaskbarMenu runs <br/>
-    &nbsp;&nbsp;&nbsp;&nbsp;The version displayed should match what you downloaded.</br>
+   The version displayed should match what you downloaded.</br>
 10. Go to About in psTaskbarMenu and click Validate. <br/>
 If validation succedes, continue with step 11 <br/>
 11. Delete the folder created in step 2 <br/>
