@@ -23,19 +23,23 @@ We apologize for the inconvenience, but these updates increase security substant
 <br/>
 <h2>How do I upgrade from version 1.0.0.X to 1.0.1.0+</h2>
 The easiest way: <br/>
+&nbsp;<i>Note: The following describes how to manually update an existing installation </i> <br/>
 1. Download the current version <br/>
     &nbsp;&nbsp;&nbsp;Save the zip file to somewhere accessible, like your desktop. <br/>
-2. Upzip the download into an empty folder.  Again, probably on your desktop. <br/>
+2. Upzip the downloaded zip file into an empty folder.  Again, probably on your desktop. <br/>
 3. Open psTaskbarMenu and go to the Settings UI <br/>
-4. Select "App Folder" <br/>
-    &nbsp;&nbsp;&nbsp;This opens an Explorer window pointing to the folder containing the application.  <br/> 
-5. Close psTaskbarMenu (x in upper right corner) <br/>
-6. Switch to the application folder window <br/>
-7. Delete allof the files <br/>
-8. Copy all of the files from the folder created in step 2 to the application folder <br/>
+4. Select "App Folder" (lower left) <br/>
+    &nbsp;&nbsp;&nbsp;This opens an Explorer window pointing to the folder containing the runninginstance of psTaskbarMenu <br/> 
+5. Close psTaskbarMenu (X in upper right corner) <br/>
+6. Switch to the application folder window (opened in step 4) <br/>
+7. Delete all of the files from the application folder <br/>
+8. Copy all of the files from the folder created in step 2 (the new version) to the application folder <br/>
 9. Verify that psTaskbarMenu runs <br/>
-10. Delete the folder created in step 2 <br/>
-11. Delete the downloaded zi file <br/>
+    &nbsp;&nbsp;&nbsp;The version displayed should match what you downloaded.</br>
+10. Go to About in psTaskbarMenu and click Validate. <br/>
+If validation succedes, continue with step 11 <br/>
+11. Delete the folder created in step 2 <br/>
+12. Delete the downloaded zip file <br/> 
 <br/>
 <h1>Coming Soon...</h1>
 * In the near future (v1.0.1.1?) psTaskbarMenu we'll get started researcing code signing.
