@@ -8,7 +8,7 @@
 <hr/>
 <h1>News</h1>
 Version 1.0.1.0 has been released. This version includes a substantial upgrade to how application integrity 
-is validated. Version details and downloads have moved (link below). psTaskbarMenu now validates the download 
+is validated. Version details and downloads have moved (link above). psTaskbarMenu now validates the download 
 package hash before executing an update. It also includes file validation logic. Application files are hashed 
 and those hashes are compared against release file hashes. Along with adding these security features, we 
 wanted to change how aplication information is retrieved and updates processed. If for some reason our file 
@@ -28,7 +28,7 @@ The easiest way: <br/>
    &nbsp;&nbsp;&nbsp;Save the zip file to somewhere accessible, like your desktop. <br/>
 2. Open psTaskbarMenu and go to the Settings UI <br/>
 3. Select "App Folder" (lower left) <br/>
-   &nbsp;&nbsp;&nbsp;This opens an Explorer window pointing to the folder containing the runninginstance of psTaskbarMenu <br/> 
+   &nbsp;&nbsp;&nbsp;This opens an Explorer window pointing to the folder containing the running instance of psTaskbarMenu <br/> 
 4. Close psTaskbarMenu (X in upper right corner) <br/>
 5. Delete all files from the application folder <br/>
 6. Upzip the downloaded zip file into the empty application folder. <br/>
