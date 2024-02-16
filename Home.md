@@ -35,7 +35,7 @@ The easiest way: <br/>
 7. Delete all of the files from the application folder <br/>
 8. Copy all of the files from the folder created in step 2 (the new version) to the application folder <br/>
 9. Verify that psTaskbarMenu runs <br/>
-   &nbsp;&nbsp;&nbsp;The version displayed should match what you downloaded.</br>
+   &nbsp;&nbsp;&nbsp;The version displayed should match what you downloaded. <br/>
 10. Go to About in psTaskbarMenu and click Validate. <br/>
 If validation succedes, continue with step 11 <br/>
 11. Delete the folder created in step 2 <br/>
